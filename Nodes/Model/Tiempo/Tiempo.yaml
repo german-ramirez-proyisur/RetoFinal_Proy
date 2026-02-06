@@ -1,0 +1,30 @@
+Name: Tiempo
+Type: FolderType
+Children:
+- Name: Object1
+  Id: g=de3f09c5382e91fff85392822d83184d
+  Type: BaseObjectType
+  Children:
+  - Name: 1 minuto
+    Type: BaseDataVariableType
+    DataType: Int32
+  - Name: 5 minutos
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1
+  - Name: 15 minutos
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 2
+  - Name: 30 minutios
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 3
+  - Name: 60 minutos
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 4
+- Name: output
+  Type: BaseDataVariableType
+  DataType: String
+  Value: "0"

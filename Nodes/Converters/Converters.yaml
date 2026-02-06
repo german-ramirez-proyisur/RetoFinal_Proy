@@ -1,0 +1,16 @@
+Name: Converters
+Type: ConvertersCategoryFolder
+Children:
+- Name: Run
+  Type: BaseDataVariableType
+  DataType: Boolean
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../NetLogic/RuntimeNetLogic1/RunN"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2

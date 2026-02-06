@@ -1,0 +1,29 @@
+Name: Translations
+Type: TranslationsCategoryFolder
+Children:
+- Name: LocalizationDictionary1
+  Type: LocalizationDictionary
+  DataType: String
+  ValueRank: OneOrMoreDimensions
+  ArrayDimensions: [0,0]
+  Value: 
+   {
+    "Type": 12,
+    "Dimensions": [14,2],
+    "Body": [
+     "","en-US",
+     "DateAndTime","Date and time",
+     "TimeSynchronizationMode","Synchronization mode",
+     "TimeZone","Time zone",
+     "AutoMode","Auto (Remote NTP server)",
+     "LocalNTPServerInterfaces","Local NTP server interfaces",
+     "Reboot","Reboot",
+     "LAN","LAN",
+     "WAN","WAN",
+     "RebootToCommitChanges","Reboot to commit changes",
+     "RemoteNTPServer","Remote NTP server",
+     "PLCaddress","PLC address",
+     "PLC","Auto (PLC)",
+     "ManualMode","Manual"
+    ]
+   }

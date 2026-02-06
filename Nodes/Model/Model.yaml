@@ -1,0 +1,75 @@
+Name: Model
+Type: ModelCategoryFolder
+Children:
+- Name: Temperatura
+  Type: BaseDataVariableType
+  DataType: Float
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../NetLogic/RuntimeNetLogic1/TemperaturaN"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Presion
+  Type: BaseDataVariableType
+  DataType: Float
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../NetLogic/RuntimeNetLogic1/PresionN"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Flujo
+  Type: BaseDataVariableType
+  DataType: Float
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../NetLogic/RuntimeNetLogic1/FlujoN"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Run
+  Type: BaseDataVariableType
+  DataType: Boolean
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../NetLogic/RuntimeNetLogic1/RunN"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: RunT
+  Type: BaseDataVariableType
+  DataType: Boolean
+- Name: RunP
+  Type: BaseDataVariableType
+  DataType: Boolean
+- Name: RunF
+  Type: BaseDataVariableType
+  DataType: Boolean
+- Name: Filter
+  Type: BaseDataVariableType
+  DataType: Boolean
+- Name: StartDate
+  Type: BaseDataVariableType
+  DataType: DateTime
+  Value: "2026-01-01T00:00:00.0000000"
+- Name: Keyvalue
+  Type: BaseDataVariableType
+  DataType: Int32
+- File: Tiempo/Tiempo.yaml
